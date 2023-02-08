@@ -327,4 +327,4 @@ module.exports = function (options, argv) {
         appConfig(options, argv),
         loaderConfig(options, argv),
     ]);
-}
+};
